@@ -1,0 +1,14 @@
+C:\Users\Zainabu\Modelethtree\bin\Debug\net10.0\Modelethtree.exe
+C:\Users\Zainabu\Modelethtree\bin\Debug\net10.0\Modelethtree.deps.json
+C:\Users\Zainabu\Modelethtree\bin\Debug\net10.0\Modelethtree.runtimeconfig.json
+C:\Users\Zainabu\Modelethtree\bin\Debug\net10.0\Modelethtree.dll
+C:\Users\Zainabu\Modelethtree\bin\Debug\net10.0\Modelethtree.pdb
+C:\Users\Zainabu\Modelethtree\obj\Debug\net10.0\Modelethtree.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zainabu\Modelethtree\obj\Debug\net10.0\Modelethtree.AssemblyInfoInputs.cache
+C:\Users\Zainabu\Modelethtree\obj\Debug\net10.0\Modelethtree.AssemblyInfo.cs
+C:\Users\Zainabu\Modelethtree\obj\Debug\net10.0\Modelethtree.csproj.CoreCompileInputs.cache
+C:\Users\Zainabu\Modelethtree\obj\Debug\net10.0\Modelethtree.dll
+C:\Users\Zainabu\Modelethtree\obj\Debug\net10.0\refint\Modelethtree.dll
+C:\Users\Zainabu\Modelethtree\obj\Debug\net10.0\Modelethtree.pdb
+C:\Users\Zainabu\Modelethtree\obj\Debug\net10.0\Modelethtree.genruntimeconfig.cache
+C:\Users\Zainabu\Modelethtree\obj\Debug\net10.0\ref\Modelethtree.dll
